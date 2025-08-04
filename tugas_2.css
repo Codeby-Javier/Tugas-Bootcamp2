@@ -1,0 +1,74 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f0f0f5;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  background-color: #004080;
+  padding: 1rem;
+  color: white;
+}
+
+.profil {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem;
+  background-color: #e6f2ff;
+}
+
+.profil-text, .profil-img {
+  flex: 1 1 300px;
+  padding: 1rem;
+}
+
+.profil-img img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.biodata {
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+.grid-biodata {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.portfolio {
+  padding: 2rem;
+  background-color: #dbeeff;
+}
+
+.grid-portfolio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.project img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .profil {
+    flex-direction: column;
+    text-align: center;
+  }
+}
